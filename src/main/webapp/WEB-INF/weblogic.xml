@@ -1,0 +1,3 @@
+<weblogic-web-app xmlns="http://xmlns.oracle.com/weblogic/weblogic-web-app">
+    <context-root>/rest</context-root>
+</weblogic-web-app>
